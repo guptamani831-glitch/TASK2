@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="The Daily Chronicle - Breaking news, world updates, politics, business, technology, sports and culture.">
+
+    <title>The Daily Chronicle | Latest News</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="header">
+
+            <div class="header-top">
+
+                <p id="date"></p>
+
+                <h1 class="logo">The Daily Chronicle</h1>
+
+                <!-- SEARCH -->
+                <div class="search-box">
+
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search news..."
+                        aria-label="Search news"
+                    >
+
+                    <button type="button" id="search-btn">
+                        Search
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- ================= NAVIGATION ================= -->
+
+            <nav class="nav" aria-label="News categories">
+
+                <button
+                    type="button"
+                    id="menu-btn"
+                    aria-expanded="false"
+                    aria-controls="menu"
+                >
+                    Menu
+                </button>
+
+                <ul id="menu">
+
+                    <li>
+                        <a href="#" data-category="general" class="active">
+                            Top Stories
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-category="world">
+                            World
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-category="nation">
+                            Politics
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-category="business">
+                            Business
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-category="technology">
+                            Technology
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-category="sports">
+                            Sports
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-category="entertainment">
+                            Culture
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <!-- ================= STATUS MESSAGE ================= -->
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <div class="page">
+
+            <main>
+
+                <!-- FEATURED NEWS -->
+
+                <section
+                    id="hero"
+                    aria-label="Featured news"
+                >
+
+                </section>
+
+                <!-- LATEST NEWS -->
+
+                <section aria-label="Latest news">
+
+                    <h2 class="section-title" id="section-heading">
+                        Latest News
+                    </h2>
+
+                    <div
+                        id="cards"
+                        class="cards"
+                    >
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <!-- ================= SIDEBAR ================= -->
+
+            <aside>
+
+                <!-- TRENDING NEWS -->
+
+                <section class="box">
+
+                    <h2>Trending Stories</h2>
+
+                    <ol id="trending">
+
+                    </ol>
+
+                </section>
+
+                <!-- NEWSLETTER -->
+
+                <section class="box newsletter">
+
+                    <h2>Daily Newsletter</h2>
+
+                    <p>
+                        Stay informed. Get the day's most important
+                        stories delivered to your inbox.
+                    </p>
+
+                    <form id="newsletter-form">
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Your email address"
+                            aria-label="Your email address"
+                            required
+                        >
+
+                        <button type="submit" id="subscribe-btn">
+                            Subscribe
+                        </button>
+
+                    </form>
+
+                    <p
+                        id="email-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <div class="footer-links">
+
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+
+            </div>
+
+            <p>
+                &copy; 2026 The Daily Chronicle. All rights reserved.
+            </p>
+
+            <p class="footer-tagline">
+                Independent stories. Informed perspectives.
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
